@@ -1,0 +1,13 @@
+name: MustikDonate
+version: '1.0'
+main: me.mustik.donate.MustikDonate
+api-version: '1.21.11'
+commands:
+  rank:
+    description: Твой ранг или выдача ранга
+    usage: "/rank set <ник> <player|copper|iron|emerald|diamond|amethyst|moder|admin>"
+  kit:
+    description: Набор твоего ранга
+permissions:
+  mustikdonate.admin:
+    default: op

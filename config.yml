@@ -1,0 +1,13 @@
+# Набор выдаётся раз в столько часов
+cooldown-hours: 24
+
+# Предметы: НАЗВАНИЕ:КОЛИЧЕСТВО
+kits:
+  player: ["BREAD:8"]
+  copper: ["BREAD:16", "COPPER_INGOT:16"]
+  iron: ["COOKED_BEEF:16", "IRON_INGOT:16"]
+  emerald: ["COOKED_BEEF:32", "EMERALD:16"]
+  diamond: ["GOLDEN_CARROT:32", "DIAMOND:8"]
+  amethyst: ["GOLDEN_CARROT:64", "DIAMOND:16", "AMETHYST_SHARD:32"]
+  moder: ["GOLDEN_CARROT:32"]
+  admin: ["GOLDEN_CARROT:64"]
